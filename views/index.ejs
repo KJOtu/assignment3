@@ -1,11 +1,34 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
-</html>
+<%- include partials/header.ejs %>
+<%- include partials/main_nav.ejs %>
+    <!--Main content-->
+<main class="container">
+    <!-- splash banner: what the app is, with buttons to the main pages -->
+    <div class="hero">
+        <h1>Assignment Tracker</h1>
+        <p>Every course assignment in one place: what's due, when, and how far along it is.</p>
+        <a href="/assignments" class="btn btn-success">View Assignments</a>
+        <a href="/assignments/add" class="btn btn-warning">Add an Assignment</a>
+    </div>
+    <!-- the main features, one column each -->
+    <div class="row">
+        <div class="col-md-4">
+            <div class="feature">
+                <h3>Track due dates</h3>
+                <p>See every assignment and its due date in one directory.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature">
+                <h3>Update progress</h3>
+                <p>Mark each one Not started, In progress or Submitted.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature">
+                <h3>Keep notes</h3>
+                <p>Add notes so you remember what each assignment needs.</p>
+            </div>
+        </div>
+    </div>
+</main>
+<%- include partials/footer.ejs %>

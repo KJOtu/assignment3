@@ -1,0 +1,42 @@
+/* my own styles (loaded after Bootstrap so they can change its look) */
+
+/* teal navbar and footer instead of Bootstrap's dark grey */
+.bg-teal
+{
+    background-color: #0f5e66;
+}
+
+/* light page background, and space at the bottom so the fixed footer doesn't cover the page */
+body
+{
+    background-color: #f4f7f7;
+    padding-bottom: 80px;
+}
+
+/* splash banner on the home page */
+.hero
+{
+    background-color: #0f5e66;
+    color: white;
+    text-align: center;
+    border-radius: 12px;
+    padding: 50px 30px;
+    margin: 30px 0px;
+}
+
+/* feature boxes on the home page */
+.feature
+{
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* teal header row in the assignments table */
+.table th
+{
+    background-color: #0f5e66;
+    color: white;
+}

@@ -1,0 +1,33 @@
+<%- include ../partials/header.ejs %>
+<%- include ../partials/main_nav.ejs %>
+    <!--Main content-->
+<main class="container">
+    <div class="row">
+        <div class="offset-md-1 col-md-10">
+            <h1><%= title %></h1>
+            <a href="/assignments/add" class="btn btn-success">Add Assignment</a>
+            <br><br>
+            <table class="table table-bordered table-striped table-hover">
+                <!--Header Row-->
+                <tr>
+                    <th class="text-center col-2">Course</th>
+                    <th class="text-center col-3">Assignment</th>
+                    <th class="text-center col-2">Due date</th>
+                    <th class="text-center col-2">Status</th>
+                    <th class="col-3">Notes</th>
+                </tr>
+                <!--Columns-->
+                <% for(let count=0;count<Assignmentlist.length;count++) { %>
+                    <tr>
+                        <td class="text-center col-2"><%= Assignmentlist[count].course %></td>
+                        <td class="text-center col-3"><%= Assignmentlist[count].title %></td>
+                        <td class="text-center col-2"><%= Assignmentlist[count].dueDate %></td>
+                        <td class="text-center col-2"><%= Assignmentlist[count].status %></td>
+                        <td class="col-3"><%= Assignmentlist[count].notes %></td>
+                    </tr>
+                <%} %>
+            </table>
+        </div>
+    </div>
+</main>
+<%- include ../partials/footer.ejs %>
