@@ -2,6 +2,8 @@
 
 Assignment Tracker website made with Express, EJS, MongoDB and Bootstrap
 
+Live site: https://assignment3-77g2.onrender.com
+
 - server.js - starts the server
 - config/app.js - sets up Express, the EJS views, the public folder, the routes and the database connection
 - config/db.js - database address, read from the .env file
