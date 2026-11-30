@@ -95,5 +95,18 @@ router.post('/edit/:id',async(req,res,next)=>{
 })
 
 /* Delete Operation */
+// delete the assignment with this _id, then go back to the list
+router.get('/delete/:id',async(req,res,next)=>{
+    try{
+        let id = req.params.id;
+        // deleteOne is Mongoose's version of the MongoDB remove() method (https://mongoosejs.com/docs/api/model.html)
+        await Assignment.deleteOne({_id:id});
+        res.redirect('/assignments');
+    }
+    catch(err){
+        console.log(err);
+        next(err);
+    }
+})
 
 module.exports = router;

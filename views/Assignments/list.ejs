@@ -11,23 +11,29 @@
                 <!--Header Row-->
                 <tr>
                     <th class="text-center col-2">Course</th>
-                    <th class="text-center col-3">Assignment</th>
+                    <th class="text-center col-2">Assignment</th>
                     <th class="text-center col-2">Due date</th>
                     <th class="text-center col-2">Status</th>
                     <th class="col-2">Notes</th>
                     <th class="text-center col-1">Edit</th>
+                    <th class="text-center col-1">Delete</th>
                 </tr>
                 <!--Columns-->
                 <% for(let count=0;count<Assignmentlist.length;count++) { %>
                     <tr>
                         <td class="text-center col-2"><%= Assignmentlist[count].course %></td>
-                        <td class="text-center col-3"><%= Assignmentlist[count].title %></td>
+                        <td class="text-center col-2"><%= Assignmentlist[count].title %></td>
                         <td class="text-center col-2"><%= Assignmentlist[count].dueDate %></td>
                         <td class="text-center col-2"><%= Assignmentlist[count].status %></td>
                         <td class="col-2"><%= Assignmentlist[count].notes %></td>
                         <!-- Edit button for this assignment, using its _id -->
                         <td class="text-center col-1">
                             <a href="/assignments/edit/<%= Assignmentlist[count]._id %>" class="btn btn-warning">Edit</a>
+                        </td>
+                        <!-- Delete button: onclick shows a confirmation message first, and Cancel stops the delete -->
+                        <td class="text-center col-1">
+                            <a href="/assignments/delete/<%= Assignmentlist[count]._id %>" class="btn btn-danger"
+                            onclick="return confirm('Are you sure you want to delete this assignment?')">Delete</a>
                         </td>
                     </tr>
                 <%} %>
