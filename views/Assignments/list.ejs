@@ -14,7 +14,8 @@
                     <th class="text-center col-3">Assignment</th>
                     <th class="text-center col-2">Due date</th>
                     <th class="text-center col-2">Status</th>
-                    <th class="col-3">Notes</th>
+                    <th class="col-2">Notes</th>
+                    <th class="text-center col-1">Edit</th>
                 </tr>
                 <!--Columns-->
                 <% for(let count=0;count<Assignmentlist.length;count++) { %>
@@ -23,7 +24,11 @@
                         <td class="text-center col-3"><%= Assignmentlist[count].title %></td>
                         <td class="text-center col-2"><%= Assignmentlist[count].dueDate %></td>
                         <td class="text-center col-2"><%= Assignmentlist[count].status %></td>
-                        <td class="col-3"><%= Assignmentlist[count].notes %></td>
+                        <td class="col-2"><%= Assignmentlist[count].notes %></td>
+                        <!-- Edit button for this assignment, using its _id -->
+                        <td class="text-center col-1">
+                            <a href="/assignments/edit/<%= Assignmentlist[count]._id %>" class="btn btn-warning">Edit</a>
+                        </td>
                     </tr>
                 <%} %>
             </table>

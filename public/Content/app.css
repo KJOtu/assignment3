@@ -40,3 +40,9 @@ body
     background-color: #0f5e66;
     color: white;
 }
+
+/* space between the fields in the Add and Edit forms */
+.form-group
+{
+    margin-bottom: 15px;
+}
